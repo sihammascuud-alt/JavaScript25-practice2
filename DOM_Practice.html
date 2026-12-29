@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Learning Hub</title>
+    <style>
+        * { box-sizing: border-box; }
+        body { margin: 0; font-family: Arial, sans-serif; color: #263444; background: #f4f6fa; line-height: 1.6; }
+        header { background: #173653; color: white; padding: 35px 24px; text-align: center; }
+        h1, h2, h3 { line-height: 1.25; }
+        main { max-width: 900px; margin: 28px auto; padding: 0 18px; }
+        section { background: white; padding: 22px; border-radius: 10px; margin-bottom: 18px; }
+        h2 { margin-top: 0; color: #173653; }
+        .cards { display: flex; flex-wrap: wrap; gap: 12px; }
+        .card { flex: 1 1 180px; background: #f5f8fc; border: 1px solid #dce5ed; border-radius: 8px; padding: 14px; }
+        .card h3 { margin-top: 0; }
+        #noticeBox { background: #fff1ca; padding: 12px; border-radius: 6px; }
+        #messageBox { background: #eef4ff; padding: 10px; border-radius: 6px; }
+        .highlight { color: #a03a12; background: #ffe6b6; font-weight: bold; text-decoration: none; padding: 4px; }
+        footer { background: #173653; color: white; padding: 18px; text-align: center; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1 id="mainTitle">Web Learning Hub</h1>
+        <p id="introText">Learn the basics of web development.</p>
+    </header>
+
+    <main>
+        <section id="aboutSection">
+            <h2>About Us</h2>
+            <p id="aboutText">We help beginners learn web development.</p>
+            <div id="messageBox">Welcome, students!</div>
+        </section>
+
+        <section id="courseSection">
+            <h2>Our Courses</h2>
+            <div class="cards">
+                <div class="card">
+                    <h3>HTML</h3>
+                    <p>Build the structure of a webpage.</p>
+                </div>
+                <div class="card">
+                    <h3>CSS</h3>
+                    <p>Design beautiful webpages.</p>
+                </div>
+                <div class="card">
+                    <h3>JavaScript</h3>
+                    <p>Make webpages interactive.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skillsSection">
+            <h2>My Skills</h2>
+            <ul id="skillList">
+                <li id="htmlSkill" class="skill">HTML</li>
+                <li id="cssSkill" class="skill">CSS</li>
+                <li id="jsSkill" class="skill">JavaScript</li>
+                  cssskilllist.remove()
+            </ul>
+          
+        </section>
+
+        <section id="newsSection">
+            <h2>Announcements</h2>
+            <div id="noticeBox">Classes start next Monday.</div>
+            <div id="noteBox">
+                <p id="oldNote">Old registration notice.</p>
+            </div>
+            <div id="updateBox">
+                <p id="oldMessage">Registration is closed.</p>
+            </div>
+        </section>
+
+        <section id="resourceSection">
+            <h2>Learning Resource</h2>
+            <a id="learnLink" href="https://developer.mozilla.org/">Visit MDN</a>
+            <p id="linkText">The resource URL will appear here.</p>
+        </section>
+    </main>
+
+    <footer>Web Learning Hub | DOM Practice</footer>
+    <script src="app.js">
+        // Write your DOM manipulation answers here.
+        // Try one question at a time.
+    </script>
+</body>
+<script src="app.js"></script>
+</html>
